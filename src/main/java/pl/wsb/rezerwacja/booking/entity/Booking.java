@@ -54,4 +54,8 @@ public class Booking {
     public LocalDateTime getEndTime() { return endTime; }
     public BigDecimal getTotalPrice() { return totalPrice; }
     public Boolean getConfirmed() { return confirmed; }
+
+    public void confirm() {
+        this.confirmed = true;
+    }
 }
